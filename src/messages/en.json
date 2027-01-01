@@ -647,7 +647,7 @@
     "closeMonth": "Close month",
     "onBehalfTitle": "Submit a report for {name}",
     "onBehalfDescription": "Report for {month}. This is recorded in the audit log.",
-    "categoryHint": "Pioneer categories need an approved arrangement.",
+    "categoryHint": "Choosing a pioneer category here also approves it.",
     "receivedAtHint": "When did the person send it? Leave empty for now. The time must be inside the reporting window.",
     "reason": "Reason",
     "reasonHint": "For example: sent by WhatsApp on the 9th.",
