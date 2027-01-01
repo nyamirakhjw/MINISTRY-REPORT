@@ -20,6 +20,7 @@
     "db:types": "supabase gen types typescript --local > src/lib/supabase/database.types.ts",
     "fn:serve": "supabase functions serve --env-file supabase/functions/.env --no-verify-jwt",
     "daily-text": "node scripts/build-daily-text.mjs",
+    "daily-text:pdf": "python3 scripts/build-daily-text-pdf.py",
     "check:content": "node scripts/check-content.mjs",
     "check:i18n": "node scripts/check-i18n.mjs",
     "check:bundles": "node scripts/check-bundles.mjs",

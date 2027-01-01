@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased: 2027 daily text
+
+- The Home banner shows the daily text for every day of 2027 (365 days, Nairobi date).
+- Very long scriptures get a smaller size so the banner stays readable on phones.
+- New builder for the booklet PDF: `npm run daily-text:pdf -- data-source/<file>.pdf <year>` (needs Python 3 and poppler).
+
 ## Unreleased: animation-master pass
 
 - Every Tailwind `transition-*` class (hovers, switches, tabs, rail) now uses the product curve (strong ease-out, 160ms) through two theme variables, instead of Tailwind's default ease.

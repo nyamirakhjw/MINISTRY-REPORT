@@ -27,6 +27,7 @@
 .db-verse[data-size="lg"] .db-text { font-size: clamp(1.625rem, 1.2rem + 2vw, 2.25rem); }
 .db-verse[data-size="md"] .db-text { font-size: clamp(1.375rem, 1.1rem + 1.4vw, 1.875rem); }
 .db-verse[data-size="sm"] .db-text { font-size: clamp(1.1875rem, 1rem + 1vw, 1.5rem); }
+.db-verse[data-size="xs"] .db-text { font-size: clamp(1.0625rem, 0.95rem + 0.5vw, 1.25rem); line-height: 1.45; text-wrap: pretty; }
 .db-ref { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem; margin-top: 0.75rem; }
 .db-ref cite { padding-top: 0.25rem; font-size: 1.0625rem; font-style: italic; color: var(--db-gold); }
 /* the arrow ends pointing down and to the right, at the Bible resting below it */
